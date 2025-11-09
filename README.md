@@ -87,6 +87,21 @@ You would need to move the side pipe to a new location to balance the pressure a
 
 Since you cannot keep moving it frequently, the system only works well at one particular flow speed (fixed frequency).
 
+### FORMULA
+
+#### Impedance Transformation Formula
+
+Used to find the impedance at a distance d from the load:
+
+<img width="322" height="70" alt="image" src="https://github.com/user-attachments/assets/b3bd0082-ebc9-4055-bd63-bab8a7f7d730" />
+
+#### Stub Susceptance (Short-Circuited Stub)
+
+This tells how much reactance the stub provides:
+
+
+<img width="322" height="70" alt="image" src="https://github.com/user-attachments/assets/37e0da46-e2f3-4fb1-9744-a6bb786a04fc" />
+
 ## DOUBLE STUB MATCHING
 
 Double stub matching is an improved method of impedance matching that uses two stubs instead of one. These stubs are placed at fixed positions along the transmission line to match the load impedance to the line impedance.
@@ -159,7 +174,23 @@ Think of the transmission line as a water pipe where you must balance the water 
 
 - When pressure changes, you simply adjust the valves (stub lengths) instead of shifting the entire pipe.
 
-  | **Feature** | **Single Stub Matching** | **Double Stub Matching** |
+  ### FORMULA
+
+  #### Stub Susceptance for Stub–1
+  
+  Stub 1 length controls first part of matching
+
+  <img width="433" height="70" alt="image" src="https://github.com/user-attachments/assets/edd74946-f897-4871-8a92-4a9353e1eb8f" />
+
+  #### Transformation Between Stubs
+
+  Used to move admittance from stub 1 to stub 2 over spacing D:
+
+  <img width="433" height="70" alt="image" src="https://github.com/user-attachments/assets/93d26bed-2c71-4e73-ba7a-0c0f26fabc54" />
+
+### COMPARISON TABLE: SINGLE STUB MATCHING AND DOUBLE MATCHING
+  
+| **Feature** | **Single Stub Matching** | **Double Stub Matching** |
 |------------|--------------------------|---------------------------|
 | **Number of stubs used** | One stub | Two stubs |
 | **Position of stubs** | Stub must be placed at an exact distance from the load | Stub positions are fixed; only stub lengths are changed |
@@ -174,3 +205,7 @@ Think of the transmission line as a water pipe where you must balance the water 
 | **Common spacing** | No fixed spacing rule | Often spaced at λ/8 or λ/4 |
 | **Practical use** | Simple, fixed-frequency systems | Microwave and RF circuits |
 
+
+### CONCLUSION
+
+Stub matching is a key method used in RF and microwave engineering to eliminate impedance mismatches and ensure efficient power transfer. By using reactive elements in the form of stubs, the unwanted inductive or capacitive components of the load can be cancelled. Single stub matching uses one stub placed at a specific position on the transmission line, making it simple but suitable only for fixed-frequency applications. Its limitations become clear when frequency changes or when working with coaxial lines. Double stub matching solves these issues by using two stubs placed at fixed locations, requiring adjustment only in their lengths. This provides greater flexibility and allows matching over a wider range of impedances. Overall, both methods play an important role in reducing signal reflections and ensuring low-loss, stable performance in high-frequency communication systems.
